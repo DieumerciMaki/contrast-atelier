@@ -116,4 +116,5 @@ export const records = [
   ["peru","#cd853f"],
   ["pink","#ffc0cb"],
   ["plum","#dda0dd"],
+  ["powderblue","#b0e0e6"],
 ];
