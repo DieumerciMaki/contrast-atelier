@@ -42,4 +42,5 @@ export const records = [
   ["deeppink","#ff1493"],
   ["deepskyblue","#00bfff"],
   ["dimgray","#696969"],
+  ["dimgrey","#696969"],
 ];
