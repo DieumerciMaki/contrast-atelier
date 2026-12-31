@@ -90,4 +90,5 @@ export const records = [
   ["mediumblue","#0000cd"],
   ["mediumorchid","#ba55d3"],
   ["mediumpurple","#9370db"],
+  ["mediumseagreen","#3cb371"],
 ];
