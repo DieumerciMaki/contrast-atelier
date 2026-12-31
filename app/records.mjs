@@ -106,4 +106,5 @@ export const records = [
   ["olivedrab","#6b8e23"],
   ["orange","#ffa500"],
   ["orangered","#ff4500"],
+  ["orchid","#da70d6"],
 ];
