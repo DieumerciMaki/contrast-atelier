@@ -130,4 +130,5 @@ export const records = [
   ["sienna","#a0522d"],
   ["silver","#c0c0c0"],
   ["skyblue","#87ceeb"],
+  ["slateblue","#6a5acd"],
 ];
