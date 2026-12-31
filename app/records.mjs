@@ -103,4 +103,5 @@ export const records = [
   ["navy","#000080"],
   ["oldlace","#fdf5e6"],
   ["olive","#808000"],
+  ["olivedrab","#6b8e23"],
 ];
