@@ -6,4 +6,5 @@ export const records = [
   ["azure","#f0ffff"],
   ["beige","#f5f5dc"],
   ["bisque","#ffe4c4"],
+  ["black","#000000"],
 ];
