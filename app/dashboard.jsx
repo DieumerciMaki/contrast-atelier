@@ -38,7 +38,7 @@ export default function Dashboard() {
   }
   const matches = records.filter(([name,hex]) => (name + " " + hex).includes(term.trim().toLowerCase()));
 
-  return <>
+  return <div className="workbench">
     <section className="panel" aria-labelledby="pair">
       <h2 id="pair">Test a color pair</h2>
       <div className="toolbar" style={{marginTop:16}}>
@@ -78,5 +78,5 @@ export default function Dashboard() {
         <span aria-hidden="true" style={{backgroundColor:hex}}/><span><strong>{name}</strong><small className="mono">{hex}</small></span>
       </button>)}</div>
     </section>
-  </>;
+  </div>;
 }
