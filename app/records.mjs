@@ -141,4 +141,5 @@ export const records = [
   ["thistle","#d8bfd8"],
   ["tomato","#ff6347"],
   ["turquoise","#40e0d0"],
+  ["violet","#ee82ee"],
 ];
