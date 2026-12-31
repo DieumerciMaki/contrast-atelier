@@ -49,4 +49,5 @@ export const records = [
   ["forestgreen","#228b22"],
   ["fuchsia","#ff00ff"],
   ["gainsboro","#dcdcdc"],
+  ["ghostwhite","#f8f8ff"],
 ];
