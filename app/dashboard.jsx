@@ -27,6 +27,9 @@ export default function Dashboard() {
   const [notice,setNotice] = useState("");
   const valid = isHex(foreground) && isHex(background);
   const score = valid ? ratio(foreground,background) : 0;
+  const accessibleText = isHex(background)
+    ? (ratio("#000000",background) >= ratio("#ffffff",background) ? "#000000" : "#ffffff")
+    : "";
   const snippet = "color: " + foreground + ";\nbackground-color: " + background + ";";
   function apply(color,value) {
     if(color === "foreground") setForeground(value);
@@ -58,7 +61,10 @@ export default function Dashboard() {
       <div className="row"><button className="primary" disabled={!valid} onClick={async()=>{
         try{await navigator.clipboard.writeText(snippet);setNotice("CSS copied.");}
         catch{setNotice(snippet);}
-      }}>Copy CSS</button><span role="status" className="mono">{notice}</span></div>
+      }}>Copy CSS</button>
+      {accessibleText && <button onClick={()=>apply("foreground",accessibleText)}
+        disabled={foreground.toLowerCase() === accessibleText}>Use {accessibleText === "#000000" ? "black" : "white"} text</button>}
+      <span role="status" className="mono">{notice}</span></div>
       <p className="result"><a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG contrast guidance ↗</a></p>
     </section>
     <section className="panel" aria-labelledby="palette">
