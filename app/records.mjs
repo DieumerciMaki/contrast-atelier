@@ -58,4 +58,5 @@ export const records = [
   ["grey","#808080"],
   ["honeydew","#f0fff0"],
   ["hotpink","#ff69b4"],
+  ["indianred","#cd5c5c"],
 ];
