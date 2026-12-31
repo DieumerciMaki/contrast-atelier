@@ -5,4 +5,5 @@ export const records = [
   ["aquamarine","#7fffd4"],
   ["azure","#f0ffff"],
   ["beige","#f5f5dc"],
+  ["bisque","#ffe4c4"],
 ];
