@@ -75,4 +75,5 @@ export const records = [
   ["lightgrey","#d3d3d3"],
   ["lightpink","#ffb6c1"],
   ["lightsalmon","#ffa07a"],
+  ["lightseagreen","#20b2aa"],
 ];
