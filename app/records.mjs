@@ -115,4 +115,5 @@ export const records = [
   ["peachpuff","#ffdab9"],
   ["peru","#cd853f"],
   ["pink","#ffc0cb"],
+  ["plum","#dda0dd"],
 ];
