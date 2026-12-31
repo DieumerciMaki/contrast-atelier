@@ -51,4 +51,5 @@ export const records = [
   ["gainsboro","#dcdcdc"],
   ["ghostwhite","#f8f8ff"],
   ["gold","#ffd700"],
+  ["goldenrod","#daa520"],
 ];
