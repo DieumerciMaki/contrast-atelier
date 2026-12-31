@@ -20,4 +20,5 @@ export const records = [
   ["cornsilk","#fff8dc"],
   ["crimson","#dc143c"],
   ["cyan","#00ffff"],
+  ["darkblue","#00008b"],
 ];
