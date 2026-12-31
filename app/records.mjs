@@ -47,4 +47,5 @@ export const records = [
   ["firebrick","#b22222"],
   ["floralwhite","#fffaf0"],
   ["forestgreen","#228b22"],
+  ["fuchsia","#ff00ff"],
 ];
