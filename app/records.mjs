@@ -16,4 +16,5 @@ export const records = [
   ["chartreuse","#7fff00"],
   ["chocolate","#d2691e"],
   ["coral","#ff7f50"],
+  ["cornflowerblue","#6495ed"],
 ];
