@@ -52,4 +52,5 @@ export const records = [
   ["ghostwhite","#f8f8ff"],
   ["gold","#ffd700"],
   ["goldenrod","#daa520"],
+  ["gray","#808080"],
 ];
