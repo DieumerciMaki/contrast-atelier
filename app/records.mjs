@@ -3,4 +3,5 @@ export const records = [
   ["antiquewhite","#faebd7"],
   ["aqua","#00ffff"],
   ["aquamarine","#7fffd4"],
+  ["azure","#f0ffff"],
 ];
