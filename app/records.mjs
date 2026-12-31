@@ -27,4 +27,5 @@ export const records = [
   ["darkgreen","#006400"],
   ["darkgrey","#a9a9a9"],
   ["darkkhaki","#bdb76b"],
+  ["darkmagenta","#8b008b"],
 ];
